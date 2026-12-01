@@ -1,6 +1,6 @@
 # Cytosplore Simian Viewer
 
-<img width="1405" height="841" alt="simianViewerTitle" src="images/simianViewerTitle.png" />
+<img width="1918" height="1121" alt="simianViewerTitle" src="images/simianViewerTitle.png" />
 
 ## Overview
 
