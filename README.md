@@ -98,6 +98,7 @@ Simian combines a coordinating view with separate differential-expression, pairw
 - [SimianViewerMultExpCompPlugin](https://github.com/ManiVaultStudio/SimianViewerMultExpCompPlugin#readme): multi-species expression comparison panel.
 - [ChartLegendViewPlugin](https://github.com/ManiVaultStudio/ChartLegendViewPlugin#readme): linked chart legend view.
 - [ClusterDifferentialExpressionPlugin](https://github.com/ManiVaultStudio/ClusterDifferentialExpressionPlugin#readme): differential-expression analysis component.
+- [Simian Viewer blog post](https://sbvis.github.io/project_blogs/?post=simianviewer): system design process description.
 
 ## Additional materials
 
