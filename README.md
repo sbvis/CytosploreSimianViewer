@@ -16,20 +16,20 @@ Simian Viewer combines project-specific components with shared ManiVault compone
 
 ### Components developed for Cytosplore Simian Viewer
 
-| Repository | Role |
-| --- | --- |
-| [SimianViewerPlugin](https://github.com/ManiVaultStudio/SimianViewerPlugin.git) | Coordinates the viewer workflow and provides the distance map view. |
-| [SimianViewerPairExpCompPlugin](https://github.com/ManiVaultStudio/SimianViewerPairExpCompPlugin.git) | Provides the pairwise expression comparison view. |
-| [SimianViewerMultExpCompPlugin](https://github.com/ManiVaultStudio/SimianViewerMultExpCompPlugin.git) | Provides the multi-species expression comparison view. |
-| [ChartLegendViewPlugin](https://github.com/ManiVaultStudio/ChartLegendViewPlugin.git) | Adds the chart legend view used alongside Simian's linked plots. |
+| Repository | Role | Contributors |
+| --- | --- | :---: |
+| [SimianViewerPlugin](https://github.com/ManiVaultStudio/SimianViewerPlugin.git) | Coordinates the viewer workflow and provides the distance map view. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/SimianViewerPlugin&columns=6)](https://github.com/ManiVaultStudio/SimianViewerPlugin/graphs/contributors) |
+| [SimianViewerPairExpCompPlugin](https://github.com/ManiVaultStudio/SimianViewerPairExpCompPlugin.git) | Provides the pairwise expression comparison view. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/SimianViewerPairExpCompPlugin&columns=6)](https://github.com/ManiVaultStudio/SimianViewerPairExpCompPlugin/graphs/contributors) |
+| [SimianViewerMultExpCompPlugin](https://github.com/ManiVaultStudio/SimianViewerMultExpCompPlugin.git) | Provides the multi-species expression comparison view. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/SimianViewerMultExpCompPlugin&columns=6)](https://github.com/ManiVaultStudio/SimianViewerMultExpCompPlugin/graphs/contributors) |
+| [ChartLegendViewPlugin](https://github.com/ManiVaultStudio/ChartLegendViewPlugin.git) | Adds the chart legend view used alongside Simian's linked plots. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/ChartLegendViewPlugin&columns=6)](https://github.com/ManiVaultStudio/ChartLegendViewPlugin/graphs/contributors) |
 
 ### Reused ManiVault components
 
-| Repository | Role |
-| --- | --- |
-| [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. |
-| [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot) | Provides scatterplot visualization for point datasets. |
-| [ClusterDifferentialExpressionPlugin](https://github.com/ManiVaultStudio/ClusterDifferentialExpressionPlugin.git) | Supplies differential-expression analysis used by the comparison views. |
+| Repository | Role | Contributors |
+| --- | --- | :---: |
+| [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/core&columns=6)](https://github.com/ManiVaultStudio/core/graphs/contributors) |
+| [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot) | Provides scatterplot visualization for point datasets. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/Scatterplot&columns=6)](https://github.com/ManiVaultStudio/Scatterplot/graphs/contributors) |
+| [ClusterDifferentialExpressionPlugin](https://github.com/ManiVaultStudio/ClusterDifferentialExpressionPlugin.git) | Supplies differential-expression analysis used by the comparison views. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/ClusterDifferentialExpressionPlugin&columns=6)](https://github.com/ManiVaultStudio/ClusterDifferentialExpressionPlugin/graphs/contributors) |
 
 ## Installers
 
